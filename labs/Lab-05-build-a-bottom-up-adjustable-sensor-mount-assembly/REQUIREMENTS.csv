@@ -1,0 +1,5 @@
+ID,Type,Requirement or assumption,Target,Evidence method,Owner,Status
+R01,Requirement,Every moving part is a component,Pass,Fusion evidence + checklist,Learner,Open
+R02,Requirement,One component is grounded,Pass,Fusion evidence + checklist,Learner,Open
+R03,Requirement,Joint types match motion,Pass,Fusion evidence + checklist,Learner,Open
+R04,Requirement,Names and hierarchy support BOM,Pass,Fusion evidence + checklist,Learner,Open

@@ -1,0 +1,5 @@
+ID,Type,Requirement or assumption,Target,Evidence method,Owner,Status
+R01,Requirement,Preserves and obstacles reflect interfaces,Pass,Fusion evidence + checklist,Learner,Open
+R02,Requirement,Loads and constraints are defensible,Pass,Fusion evidence + checklist,Learner,Open
+R03,Requirement,Manufacturing methods are explicit,Pass,Fusion evidence + checklist,Learner,Open
+R04,Requirement,Outcome choice considers more than mass,Pass,Fusion evidence + checklist,Learner,Open

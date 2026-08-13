@@ -1,0 +1,5 @@
+ID,Type,Requirement or assumption,Target,Evidence method,Owner,Status
+R01,Requirement,Sketch is fully constrained,Pass,Fusion evidence + checklist,Learner,Open
+R02,Requirement,Named parameters control critical geometry,Pass,Fusion evidence + checklist,Learner,Open
+R03,Requirement,Pattern/mirror replaces duplicates,Pass,Fusion evidence + checklist,Learner,Open
+R04,Requirement,Timeline is warning-free,Pass,Fusion evidence + checklist,Learner,Open

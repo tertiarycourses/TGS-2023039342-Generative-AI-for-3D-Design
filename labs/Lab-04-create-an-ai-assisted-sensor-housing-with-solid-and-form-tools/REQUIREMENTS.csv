@@ -1,0 +1,5 @@
+ID,Type,Requirement or assumption,Target,Evidence method,Owner,Status
+R01,Requirement,Body type is chosen intentionally,Pass,Fusion evidence + checklist,Learner,Open
+R02,Requirement,Wall thickness meets the brief,Pass,Fusion evidence + checklist,Learner,Open
+R03,Requirement,No self-intersection,Pass,Fusion evidence + checklist,Learner,Open
+R04,Requirement,Production features remain editable,Pass,Fusion evidence + checklist,Learner,Open

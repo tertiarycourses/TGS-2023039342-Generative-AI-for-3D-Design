@@ -1,0 +1,5 @@
+ID,Type,Requirement or assumption,Target,Evidence method,Owner,Status
+R01,Requirement,Master geometry owns interfaces,Pass,Fusion evidence + checklist,Learner,Open
+R02,Requirement,Cross-component references are limited,Pass,Fusion evidence + checklist,Learner,Open
+R03,Requirement,Change propagates predictably,Pass,Fusion evidence + checklist,Learner,Open
+R04,Requirement,Drawings remain current,Pass,Fusion evidence + checklist,Learner,Open

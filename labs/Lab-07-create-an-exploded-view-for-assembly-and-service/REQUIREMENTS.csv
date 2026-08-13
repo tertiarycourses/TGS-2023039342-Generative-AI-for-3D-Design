@@ -1,0 +1,5 @@
+ID,Type,Requirement or assumption,Target,Evidence method,Owner,Status
+R01,Requirement,Sequence follows access,Pass,Fusion evidence + checklist,Learner,Open
+R02,Requirement,Transforms follow assembly axes,Pass,Fusion evidence + checklist,Learner,Open
+R03,Requirement,Trails are selective,Pass,Fusion evidence + checklist,Learner,Open
+R04,Requirement,Key state is readable without narration,Pass,Fusion evidence + checklist,Learner,Open

@@ -1,0 +1,5 @@
+ID,Type,Requirement or assumption,Target,Evidence method,Owner,Status
+R01,Requirement,Motion has a stated purpose,Pass,Fusion evidence + checklist,Learner,Open
+R02,Requirement,Camera remains orienting,Pass,Fusion evidence + checklist,Learner,Open
+R03,Requirement,Critical states pause,Pass,Fusion evidence + checklist,Learner,Open
+R04,Requirement,Claims are tied to captured evidence,Pass,Fusion evidence + checklist,Learner,Open

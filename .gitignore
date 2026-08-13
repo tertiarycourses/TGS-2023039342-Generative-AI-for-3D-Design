@@ -1,0 +1,12 @@
+.DS_Store
+.env
+.env.*
+assessment/
+reference/
+.claude/
+courseware/build/
+courseware/qa/
+courseware/archive/
+~$*
+*.tmp
+*.log

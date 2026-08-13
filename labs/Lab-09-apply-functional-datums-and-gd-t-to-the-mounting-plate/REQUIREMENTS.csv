@@ -1,0 +1,5 @@
+ID,Type,Requirement or assumption,Target,Evidence method,Owner,Status
+R01,Requirement,Datums reflect assembly,Pass,Fusion evidence + checklist,Learner,Open
+R02,Requirement,Hole pattern is located,Pass,Fusion evidence + checklist,Learner,Open
+R03,Requirement,No duplicate dimensions,Pass,Fusion evidence + checklist,Learner,Open
+R04,Requirement,Tolerance is manufacturable and inspectable,Pass,Fusion evidence + checklist,Learner,Open
