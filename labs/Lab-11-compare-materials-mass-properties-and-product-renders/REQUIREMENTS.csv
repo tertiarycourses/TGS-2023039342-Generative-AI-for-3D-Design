@@ -1,5 +1,0 @@
-ID,Type,Requirement or assumption,Target,Evidence method,Owner,Status
-R01,Requirement,Physical and appearance assignments are distinguished,Pass,Fusion evidence + checklist,Learner,Open
-R02,Requirement,Mass is read from current model,Pass,Fusion evidence + checklist,Learner,Open
-R03,Requirement,Trade-offs include process and cost,Pass,Fusion evidence + checklist,Learner,Open
-R04,Requirement,Renders are labelled as concept visuals,Pass,Fusion evidence + checklist,Learner,Open

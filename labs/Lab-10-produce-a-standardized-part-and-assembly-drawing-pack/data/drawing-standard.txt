@@ -1,0 +1,12 @@
+CLASS DRAWING STANDARD
+
+A short stand-in for a company standard. In your own work, use your company's.
+
+- Units: millimetres. Angles in degrees.
+- Projection: first angle. Show the projection symbol in the title block.
+- Sheet: A3 landscape. Main scale 1:1, or 1:2 when 1:1 does not fit.
+- General tolerance: ISO 2768-1, class m (medium), unless a dimension says otherwise.
+- Datums: A = mounting face, B = long edge, C = short edge.
+- Title block: title, part number, material, finish, scale, drawn by, checked by, date, revision.
+- Notes: deburr all edges 0.3 to 0.5 mm; finish and material as stated in the title block.
+- Revision: A for the first release, then B, C. Every change gets a row with a reason, a date and a name.

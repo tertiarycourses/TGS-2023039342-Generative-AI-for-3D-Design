@@ -1,0 +1,7 @@
+name,expression,unit,comment
+env_l,50 mm,mm,Board envelope length
+env_w,32 mm,mm,Board envelope width
+env_h,14 mm,mm,Board envelope height
+wall,2 mm,mm,Housing wall thickness
+clearance,0.5 mm,mm,Gap between board and wall
+boss_od,7 mm,mm,Screw boss outside diameter (M3)

@@ -1,0 +1,5 @@
+id,type,requirement,target,how_we_check,owner,status
+R1,Requirement,Body type is chosen intentionally,Yes,Your evidence file,,Open
+R2,Requirement,Wall thickness meets the brief,Yes,Your evidence file,,Open
+R3,Requirement,No self-intersection,Yes,Your evidence file,,Open
+R4,Requirement,Production features remain editable,Yes,Your evidence file,,Open

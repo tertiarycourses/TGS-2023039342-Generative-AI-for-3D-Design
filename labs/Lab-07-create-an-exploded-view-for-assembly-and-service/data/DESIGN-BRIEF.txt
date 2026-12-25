@@ -1,0 +1,32 @@
+DESIGN BRIEF  ·  Lab 07: Create an Exploded View for Assembly and Service
+Client: Harbour Vision Systems (fictional)
+
+THE CLIENT'S EMAIL
+"Our technicians have never seen this mount. Show them how it comes apart."
+
+WHAT WE KNOW
+- The technician has one hex key and one spanner.
+- The sensor and cradle are changed on site. The base stays on the machine.
+- Every part moves along the Y axis, the axis of the screws.
+- A checked order is in explode-table.csv.
+
+LIMITS
+- No part may pass through another part.
+- Five stages or fewer.
+
+WHAT WE DO NOT KNOW (do not guess: ask, or write UNKNOWN)
+- Whether the technician works above or below the mount.
+
+NOT PART OF THIS JOB
+- Repair of the sensor itself.
+
+NUMBERS TO CHECK YOUR WORK AGAINST
+- Eight moves, 12.5 seconds, and the base does not move.
+
+YOU HAND IN
+- A five-stage storyboard
+- The explode table: part, direction, distance, time
+- The exploded view with trail lines
+- Four pictures: assembled, two stages in between, fully exploded
+
+Harbour Vision Systems, its people and every figure are fictional and were written for this course.

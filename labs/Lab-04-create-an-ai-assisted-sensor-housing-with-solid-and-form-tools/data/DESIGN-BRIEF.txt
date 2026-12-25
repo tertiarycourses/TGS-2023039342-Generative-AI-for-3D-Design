@@ -1,0 +1,34 @@
+DESIGN BRIEF  ·  Lab 04: Create an AI-Assisted Sensor Housing with Solid and Form Tools
+Client: Harbour Vision Systems (fictional)
+
+THE CLIENT'S EMAIL
+"The small circuit board behind the sensor needs a box. Our electronics team says the next board will be bigger."
+
+WHAT WE KNOW
+- The board is 50 x 32 x 14 mm today.
+- The next board is 56 x 32 x 16 mm.
+- Walls are 2 mm. The gap around the board is 0.5 mm.
+- Four bosses for M3 screws, 7 mm outside diameter.
+- Sizes are in housing-parameters.csv.
+
+LIMITS
+- Two parts: Housing_Lower and Housing_Upper.
+- Both will be 3D printed.
+
+WHAT WE DO NOT KNOW (do not guess: ask, or write UNKNOWN)
+- How warm the board gets.
+- Whether the box must keep water out.
+
+NOT PART OF THIS JOB
+- The board and its connectors.
+
+NUMBERS TO CHECK YOUR WORK AGAINST
+- Outside size today: 55 x 37 x 19 mm. With the new board: 61 x 37 x 21 mm.
+
+YOU HAND IN
+- Housing_Lower: solid, shelled, with four bosses
+- Housing_Upper: a simple Form with a grip
+- A section view with wall and gap measured
+- The same housing after the new board size
+
+Harbour Vision Systems, its people and every figure are fictional and were written for this course.

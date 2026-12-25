@@ -1,0 +1,5 @@
+id,type,requirement,target,how_we_check,owner,status
+R1,Requirement,Master geometry owns interfaces,Yes,Your evidence file,,Open
+R2,Requirement,Cross-component references are limited,Yes,Your evidence file,,Open
+R3,Requirement,Change propagates predictably,Yes,Your evidence file,,Open
+R4,Requirement,Drawings remain current,Yes,Your evidence file,,Open

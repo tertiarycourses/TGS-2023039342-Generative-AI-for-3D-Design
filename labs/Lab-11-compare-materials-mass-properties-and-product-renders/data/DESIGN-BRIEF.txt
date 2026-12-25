@@ -1,0 +1,32 @@
+DESIGN BRIEF  ·  Lab 11: Compare Materials, Mass Properties, and Product Renders
+Client: Harbour Vision Systems (fictional)
+
+THE CLIENT'S EMAIL
+"Can it be lighter? Can it be cheaper? Can we see it in black?"
+
+WHAT WE KNOW
+- Compare aluminium 6061, POM-C (acetal) and stainless steel 304 for the base, arm and cradle.
+- Volumes are in reference-volumes.csv. Densities are in material-data.csv.
+- The three parts should stay under 250 g together.
+
+LIMITS
+- A cell with no source says UNKNOWN.
+- Every render is labelled as a concept visual.
+
+WHAT WE DO NOT KNOW (do not guess: ask, or write UNKNOWN)
+- Prices and lead times.
+- The strength each part really needs.
+
+NOT PART OF THIS JOB
+- The bought parts and the sensor.
+
+NUMBERS TO CHECK YOUR WORK AGAINST
+- About 212 g in aluminium, 111 g in acetal and 628 g in stainless steel.
+
+YOU HAND IN
+- Mass for three materials, read from the model
+- A comparison with cost and process, unknowns marked
+- Three renders labelled as concept visuals
+- One recommendation and the next test
+
+Harbour Vision Systems, its people and every figure are fictional and were written for this course.

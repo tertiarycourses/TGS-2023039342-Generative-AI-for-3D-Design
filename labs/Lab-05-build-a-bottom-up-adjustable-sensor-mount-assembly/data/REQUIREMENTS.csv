@@ -1,0 +1,5 @@
+id,type,requirement,target,how_we_check,owner,status
+R1,Requirement,Every moving part is a component,Yes,Your evidence file,,Open
+R2,Requirement,One component is grounded,Yes,Your evidence file,,Open
+R3,Requirement,Joint types match motion,Yes,Your evidence file,,Open
+R4,Requirement,Names and hierarchy support BOM,Yes,Your evidence file,,Open

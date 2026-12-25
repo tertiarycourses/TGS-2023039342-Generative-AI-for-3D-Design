@@ -1,6 +1,6 @@
 # Source and Visual Asset Register — Generative AI for 3D Design
 
-Version v6.0 · 13 August 2026
+Version v7.0 · 25 December 2026
 
 ## Instructional sources
 
@@ -17,28 +17,29 @@ Version v6.0 · 13 August 2026
 - **Autodesk assembly relationships:** https://help.autodesk.com/cloudhelp/ENU/Fusion-Assemble/files/ASM-JOINTS.htm
 - **Autodesk drawing annotation tools:** https://help.autodesk.com/cloudhelp/ENU/Fusion-Drawing/files/GUID-5213B984-F606-4A92-993A-C67AB8482F4A.htm
 - **Autodesk feature control frame:** https://help.autodesk.com/cloudhelp/ENU/Fusion-Drawing/files/GUID-911E6E93-4001-4789-BE2F-DA97888A3D70.htm
-- **User-supplied Fusion tutorial playlist:** https://www.youtube.com/playlist?list=PLEzzQIuBvBkr7tNcgERS9IIxLSPbb8A6M
+- **Autodesk Fusion MCP server:** https://help.autodesk.com/view/fusion360/ENU/?guid=ADSKMCP_FusionDesktopMcp_autodesk_fusion_mcp_server_html
+- **Connecting to the Fusion MCP server:** https://help.autodesk.com/view/fusion360/ENU/?guid=ADSKMCP_FusionDesktopMcp_connecting_to_the_fusion_mcp_server_html
+- **Fusion API: What's New:** https://help.autodesk.com/cloudhelp/ENU/Fusion-360-API/files/WhatsNew.htm
+- **Autodesk blog: bringing Fusion to Claude:** https://aps.autodesk.com/blog/bringing-fusion-claude-creative-work
+- **Autodesk blog: build your own Fusion add-ins:** https://www.autodesk.com/products/fusion-360/blog/build-your-own-fusion-add-ins-with-the-fusion-mcp/
 
-## AI-generated visual assets
+Autodesk pages were read on 25 December 2026. The API functions `moveComponent` and video publishing are marked as preview by Autodesk.
 
-These images are concept visuals, not verified engineering evidence. They were generated with the Codex imagegen skill and saved locally so the deck does not depend on external URLs.
+## Pictures of the CAD models
 
-### generative-bracket-hero.png
+`fig-*.png` in `courseware/assets/` are drawn by `courseware/build/build_cad.py` and `build_cad_labs.py` from the same CAD that makes the STEP files in the lab folders. They are not Fusion screenshots and not AI images. The model was checked for overlaps in the assembled position, along every explode move, and through the tilt range.
 
-- Purpose: Cover and generative design outcome visual
-- Label: AI-generated concept visual
-- Prompt: A premium photorealistic topology-optimized aluminium bracket family on a bright white engineering grid, wide 16:9 composition with negative space, no text, logos, UI, or watermark.
+The two AI-generated pictures of v6.0 are no longer used.
 
-### exploded-sensor-mount.png
+## Invented figures
 
-- Purpose: Assembly/exploded view and capstone visual
-- Label: AI-generated concept visual
-- Prompt: A clean photorealistic exploded adjustable sensor mount assembly with aligned components and subtle blue guide lines on a white technical grid, no text, logos, UI, or watermark.
+Harbour Vision Systems, its people, its brief and the generative design results in Lab 12 are invented for teaching and are labelled so. Masses are calculated from the course CAD and typical densities.
 
 ## Coverage decisions
 
 - The 156-slide legacy deck is the minimum coverage floor for Fusion foundations, parts, assemblies, exploded views, drawings, GD&T, materials, and rendering.
-- The current course page controls the title, four-day/32-hour duration, six topic headings, six learning outcomes, and assessment presence.
+- The title is the one registered with SSG for TGS-2023039342 (read from the SSG course record on 25 December 2026). The course page, the LMS and this courseware use the same title. The course page gives the six topic headings.
 - Autodesk help controls current Fusion terminology and generative-design workflow details.
-- The user-supplied YouTube playlist is optional reinforcement and appears only in lab README files, not in the main deck or Learner Guide.
-- Click-by-click Fusion procedures appear in the Learner Guide and lab files, not in the main slide deck.
+- No video links: the playlist linked in v6.0 was removed.
+- The approved Course Proposal v1.1 controls learning outcomes, topic coverage, learning-unit hours and assessment durations.
+- The deck gives each lab in ten steps. The Learner Guide and lab sheets carry the same steps with the prompts, checks and fixes.

@@ -1,0 +1,7 @@
+note,outcome,method,material,mass_g,min_safety_factor,max_displacement_mm
+INVENTED FOR CLASS,O1,Unrestricted,Aluminium AlSi10Mg,74,2.1,0.31
+INVENTED FOR CLASS,O2,Additive (Z up),Aluminium AlSi10Mg,88,2.6,0.24
+INVENTED FOR CLASS,O3,3-axis milling,Aluminium 6061,131,3.4,0.15
+INVENTED FOR CLASS,O4,3-axis milling,Aluminium 6061,118,1.8,0.22
+INVENTED FOR CLASS,O5,Additive (Z up),Aluminium AlSi10Mg,69,1.6,0.42
+INVENTED FOR CLASS,O6,2.5-axis milling,Aluminium 6061,164,3.9,0.12

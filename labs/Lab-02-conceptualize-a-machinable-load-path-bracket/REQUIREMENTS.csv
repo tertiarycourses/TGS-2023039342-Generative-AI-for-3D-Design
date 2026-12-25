@@ -1,5 +1,0 @@
-ID,Type,Requirement or assumption,Target,Evidence method,Owner,Status
-R01,Requirement,Three interfaces are dimensioned,Pass,Fusion evidence + checklist,Learner,Open
-R02,Requirement,Load path is visible,Pass,Fusion evidence + checklist,Learner,Open
-R03,Requirement,No unreachable pocket,Pass,Fusion evidence + checklist,Learner,Open
-R04,Requirement,Radii and stock strategy are credible,Pass,Fusion evidence + checklist,Learner,Open

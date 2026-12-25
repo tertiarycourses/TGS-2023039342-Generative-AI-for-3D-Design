@@ -1,0 +1,5 @@
+id,type,requirement,target,how_we_check,owner,status
+R1,Requirement,Motion has a stated purpose,Yes,Your evidence file,,Open
+R2,Requirement,Camera remains orienting,Yes,Your evidence file,,Open
+R3,Requirement,Critical states pause,Yes,Your evidence file,,Open
+R4,Requirement,Claims are tied to captured evidence,Yes,Your evidence file,,Open

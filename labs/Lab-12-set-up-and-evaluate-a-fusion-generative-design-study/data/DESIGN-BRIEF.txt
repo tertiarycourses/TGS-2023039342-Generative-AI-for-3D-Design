@@ -1,0 +1,34 @@
+DESIGN BRIEF  ·  Lab 12: Set Up and Evaluate a Fusion Generative Design Study
+Client: Harbour Vision Systems (fictional)
+
+THE CLIENT'S EMAIL
+"The reject-station bracket works, but it is heavy. Can the computer find a lighter one that we can still make?"
+
+WHAT WE KNOW
+- Two M8 bolts, 80 mm apart, and a 12 mm pin 60 mm above the base.
+- The pin carries 250 N, straight down towards the base.
+- Bracket_Seed.step holds three preserves and four obstacles.
+
+LIMITS
+- Safety factor 2.0 or more.
+- Movement 0.30 mm or less.
+- Materials: aluminium only.
+- The shop has a 3-axis mill and no metal printer.
+
+WHAT WE DO NOT KNOW (do not guess: ask, or write UNKNOWN)
+- The fatigue life.
+- The price of a printed part.
+
+NOT PART OF THIS JOB
+- Release of any outcome without a test.
+
+NUMBERS TO CHECK YOUR WORK AGAINST
+- The numbers in generative-outcomes-sample.csv are invented for class. They are not results from Fusion.
+
+YOU HAND IN
+- A study with named preserves and obstacles
+- Loads, limits and methods written down
+- Two different outcomes on a shortlist
+- A list of what must be proved before release
+
+Harbour Vision Systems, its people and every figure are fictional and were written for this course.

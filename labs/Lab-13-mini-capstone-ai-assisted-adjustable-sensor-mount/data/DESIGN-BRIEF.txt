@@ -1,0 +1,32 @@
+DESIGN BRIEF  ·  Lab 13: Mini Capstone: AI-Assisted Adjustable Sensor Mount
+Client: Harbour Vision Systems (fictional)
+
+THE CLIENT'S EMAIL
+"We want to approve the mount this week. Tell us what you recommend, what it is based on, and what could go wrong."
+
+WHAT WE KNOW
+- The sensor has a round body, 30 mm in diameter.
+- The mount tilts about one axis, from -60 to +60 degrees.
+- It bolts to the machine with M6 screws on a 60 x 40 mm pattern.
+- The pivot is 45 mm above the machine face. The clamp axis is 70 mm from the pivot.
+- The technician needs 25 mm of clear space to turn the knob.
+- Choose one setting: dry indoor line, washdown area or outdoor gate.
+
+LIMITS
+- Seven minutes. One clear request.
+- One revision letter across the model, drawings and slides.
+- Every claim is marked Proved, Assumed or Missing.
+
+WHAT WE DO NOT KNOW (do not guess: ask, or write UNKNOWN)
+- Everything you marked UNKNOWN in Labs 01 to 12.
+
+NOT PART OF THIS JOB
+- New functions and new parts.
+
+YOU HAND IN
+- One controlled package with a single revision
+- An evidence index: requirement, file, result
+- Exploded view, drawing and material choice that agree
+- A seven-minute design review
+
+Harbour Vision Systems, its people and every figure are fictional and were written for this course.

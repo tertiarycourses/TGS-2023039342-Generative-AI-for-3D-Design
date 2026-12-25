@@ -1,0 +1,14 @@
+name,expression,unit,comment
+base_l,80 mm,mm,Base length (X)
+base_w,60 mm,mm,Base width (Y)
+base_t,8 mm,mm,Base thickness
+hole_pitch_x,60 mm,mm,Mounting hole pitch X
+hole_pitch_y,40 mm,mm,Mounting hole pitch Y
+base_hole_d,6.6 mm,mm,Clearance hole for M6
+pivot_height,45 mm,mm,Base face to pivot axis
+arm_length,70 mm,mm,Pivot axis to cradle clamp axis
+arm_t,8 mm,mm,Arm thickness
+spacer_t,2 mm,mm,Spacer thickness
+cradle_id,30 mm,mm,Sensor envelope diameter
+cradle_od,44 mm,mm,Cradle ring outside diameter
+service_clearance,25 mm,mm,Clear space to turn the knob

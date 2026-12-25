@@ -1,0 +1,9 @@
+order,component,dx_mm,dy_mm,dz_mm,start_s,end_s,trail,group,service_note
+1,Sensor,0,150,0,1.0,2.0,yes,Sensor,Slides out along the sensor axis.
+2,Cradle_Nut,0,112,0,2.5,3.5,yes,Clamp,"Hold the screw head, turn the nut off."
+3,Cradle,0,80,0,4.0,5.0,yes,Clamp,Lift off the clamp screw.
+4,Cradle_Screw,0,-60,0,5.5,6.5,yes,Clamp,Withdraw from the back of the arm.
+5,Clamp_Knob,0,84,0,7.0,8.0,yes,Pivot,Unscrew from the pivot screw.
+6,Arm,0,46,0,8.5,9.5,yes,Pivot,Slide off the pivot screw.
+7,Spacer,0,22,0,10.0,11.0,yes,Pivot,Small part: do not lose it.
+8,Pivot_Screw,0,-48,0,11.5,12.5,yes,Pivot,Pull out towards the back.

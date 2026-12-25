@@ -1,0 +1,9 @@
+name,expression,unit,comment
+plate_w,120 mm,mm,Plate width (X)
+plate_h,80 mm,mm,Plate height (Y)
+plate_t,8 mm,mm,Plate thickness (Z)
+edge,12 mm,mm,Hole centre to plate edge
+slot_l,40 mm,mm,Slot overall length
+slot_w,10 mm,mm,Slot width
+corner_r,8 mm,mm,Corner radius
+hole_d,6.6 mm,mm,Clearance hole for M6

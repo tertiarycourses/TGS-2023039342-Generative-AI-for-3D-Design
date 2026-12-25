@@ -1,0 +1,9 @@
+joint,component_one,component_two,type,axis,minimum,maximum,rest,why
+Pivot,Arm,Base,Revolute,Pivot axis (Y),-60 deg,60 deg,0 deg,The only adjustment the brief asks for
+Clamp,Cradle,Arm,Rigid,Clamp screw axis (Y),,,,"Clamped tight in use, so it carries no motion"
+Sensor_Seat,Sensor,Cradle,Rigid,Sensor axis (Y),,,,The sensor is held by the cradle
+Spacer_Seat,Spacer,Base,Rigid,Pivot axis (Y),,,,Sits against the lug
+Pivot_Fastener,Pivot_Screw,Base,Rigid,Pivot axis (Y),,,,Stays with the base
+Knob_Fastener,Clamp_Knob,Pivot_Screw,Rigid,Pivot axis (Y),,,,Tightened after the angle is set
+Clamp_Screw,Cradle_Screw,Arm,Rigid,Clamp screw axis (Y),,,,Moves with the arm
+Clamp_Nut,Cradle_Nut,Cradle_Screw,Rigid,Clamp screw axis (Y),,,,Moves with the arm

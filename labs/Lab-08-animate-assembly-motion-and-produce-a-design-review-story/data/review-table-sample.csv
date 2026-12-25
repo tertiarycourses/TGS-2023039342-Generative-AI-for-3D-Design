@@ -1,0 +1,9 @@
+order,component,dx_mm,dy_mm,dz_mm,start_s,end_s,trail,group,service_note
+1,Sensor,0,150,0,2.0,4.0,yes,Sensor,"Hold from 4 to 6 seconds: the sensor is out, the mount is still on the machine."
+2,Cradle_Nut,0,112,0,6.0,8.0,yes,Clamp,Slow: show which way the nut turns.
+3,Cradle,0,80,0,8.0,9.0,yes,Clamp,Simple slide.
+4,Cradle_Screw,0,-60,0,9.0,10.0,yes,Clamp,"Hold from 10 to 13 seconds: key frame, the question is answered."
+5,Clamp_Knob,0,84,0,13.0,15.0,yes,Pivot,Slow: unscrew.
+6,Arm,0,46,0,15.0,16.0,yes,Pivot,Simple slide.
+7,Spacer,0,22,0,16.0,17.0,yes,Pivot,Simple slide.
+8,Pivot_Screw,0,-48,0,17.0,18.0,yes,Pivot,"Hold from 18 to 22 seconds: all parts in view."

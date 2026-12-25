@@ -1,13 +1,13 @@
 # Generative AI for 3D Design
 
-A four-day WSQ course on responsible generative AI for mechanical design in Autodesk Fusion — from AI-grounded design briefs to parametric parts, assemblies, drawings with GD&T, and generative-design studies.
+A four-day WSQ course in Autodesk Fusion. Learners connect Claude Code to Fusion, then take one product from a client's email to an approved design: parts, assembly, exploded view, service film, drawings with GD&T and a generative design study.
 
 | Course detail | Information |
 |---|---|
 | Course code | `TGS-2023039342` |
 | Programme | WSQ |
 | Duration | 4 days (32 hours) |
-| Current release | `v6.0` |
+| Current release | `v7.0` (25 December 2026) |
 | Registration | [View course details and register](https://www.tertiarycourses.com.sg/wsq-generative-ai-for-3d-design.html) |
 | Funding | Up to 70% SkillsFuture course fee funding for eligible Singapore Citizens and PRs. Eligibility and terms apply — see the course page. |
 
@@ -15,25 +15,32 @@ A four-day WSQ course on responsible generative AI for mechanical design in Auto
 
 ## About the course
 
-Learners use generative AI as a design assistant while keeping engineering judgement in charge: framing requirements, building robust parametric models in Fusion, producing assemblies, animations and controlled drawings, and configuring and evaluating generative-design studies, ending with an integrated mini capstone.
+Every lab works on the same product: an adjustable sensor mount with nine parts for a fictional client, Harbour Vision Systems. Claude Code plans the work, runs small scripts in Fusion and checks the model. The learner approves each step and owns the design.
+
+## What is new in v7.0
+
+- Claude Code works inside Autodesk Fusion through Autodesk's own [Fusion MCP server](https://help.autodesk.com/view/fusion360/ENU/?guid=ADSKMCP_FusionDesktopMcp_autodesk_fusion_mcp_server_html).
+- Learners generate an exploded view from a prompt and a table. Every lab also has a route by hand.
+- Each lab folder has CAD files, data and, where needed, a Python script that the learner can read.
+- A [Lab Prompts page](prompts/index.html) copies any prompt in one click. Download the folder and open it in a browser.
 
 ## Learning outcomes
 
-- LO1: Conceptualize machine part designs to meet functional specifications.
-- LO2: Generate sketches and CAD models for machine parts using curves and primitive features.
-- LO3: Create assemblies and drawings using top-down and bottom-up methodologies.
-- LO4: Produce exploded views and animations for assemblies.
+- LO1: Conceptualize machine part designs in alignment with international and industry drawing standards to meet functional requirements.
+- LO2: Generate CAD models for machine parts using analytical techniques and CAD applications.
+- LO3: Create assemblies and drawings focusing on top-down and bottom-up methodologies.
+- LO4: Produce exploded views and animations for assemblies using Fusion 360.
 - LO5: Apply GD&T principles to produce detailed and standardized drafts and models.
-- LO6: Create orthographic models and review them for improvements against machine specifications.
+- LO6: Create and review orthographic models applying material selection principles for design improvements.
 
 ## Topics covered
 
-1. Frame a design problem and ground AI with requirements.
-2. Build robust parametric parts in Fusion.
-3. Create assemblies, joints, exploded views, and animations.
-4. Produce controlled drawings and GD&T.
-5. Configure and evaluate generative-design studies.
-6. Deliver an integrated mini capstone and business design review.
+1. AI-Assisted Machine Part Design and Conceptualization
+2. Generative AI for Sketching and 3D CAD Modeling
+3. AI-Assisted Assembly Design and Modeling
+4. Creating Exploded Views and Assembly Animations with AI
+5. AI-Assisted GD&T and Standardized Technical Drawings
+6. Orthographic Modeling, AI-Based Review and Design Optimization
 
 ## Labs
 
@@ -51,22 +58,25 @@ Learners use generative AI as a design assistant while keeping engineering judge
 - [Lab 12: Set Up and Evaluate a Fusion Generative Design Study](labs/Lab-12-set-up-and-evaluate-a-fusion-generative-design-study/)
 - [Lab 13: Mini Capstone: AI-Assisted Adjustable Sensor Mount](labs/Lab-13-mini-capstone-ai-assisted-adjustable-sensor-mount/)
 
-See the [lab index](labs/README.md). Each lab folder holds instructions, a checklist, data files, and a sample PPT/PDF design review.
+Each lab folder holds the instructions as a PDF, a checklist, a review deck template, data, any scripts, and an empty `outputs/` folder. The file `labs/CLAUDE.md` gives Claude Code the working rules for the labs.
+
+The scripts were checked against Autodesk's API reference and a simulated Fusion, not inside Fusion itself. Save a version of your design before you run one. The functions that move parts and publish video are [preview functions](https://help.autodesk.com/cloudhelp/ENU/Fusion-360-API/files/WhatsNew.htm) that Autodesk may still change.
 
 ## Courseware package
 
 | Item | Files |
 |---|---|
-| Slide deck (v6.0) | [PPTX](<courseware/Generative AI for 3D Design-v6.0.pptx>) · [PDF](<courseware/Generative AI for 3D Design-v6.0.pdf>) |
+| Slide deck (v7.0) | [PPTX](<courseware/Generative AI for 3D Design-v7.0.pptx>) · [PDF](<courseware/Generative AI for 3D Design-v7.0.pdf>) |
 | Learner Guide | [DOCX](<courseware/LG-Generative AI for 3D Design.docx>) · [PDF](<courseware/LG-Generative AI for 3D Design.pdf>) |
 | Lesson Plan | [DOCX](<courseware/LP-Generative AI for 3D Design.docx>) · [PDF](<courseware/LP-Generative AI for 3D Design.pdf>) |
+| Lab Prompts page | [prompts/index.html](prompts/index.html) |
 | Source coverage | [SOURCE-COVERAGE.md](courseware/SOURCE-COVERAGE.md) |
 
 The slide deck includes the "Login to LMS and Download Course Material" slide showing how learners sign in to the Tertiary Infotech LMS to download the course material.
 
 ## Public/private distribution boundary
 
-Published here: the slide deck, Learner Guide, Lesson Plan and labs. Withheld: the confidential WA and PP papers and answer keys (`assessment/`), source references (`reference/`), credentials and `.env` files, and superseded versions (`courseware/archive/`).
+Published here: the slide deck, Learner Guide, Lesson Plan, labs and prompts. Withheld: the confidential WA and PP papers and answer keys (`assessment/`), the Facilitator Guide and Assessment Plan, source references (`reference/`), credentials and `.env` files, and superseded versions (`courseware/archive/`).
 
 ## Attribution
 

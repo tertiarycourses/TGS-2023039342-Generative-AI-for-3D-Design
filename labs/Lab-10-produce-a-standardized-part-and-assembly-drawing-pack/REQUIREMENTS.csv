@@ -1,5 +1,0 @@
-ID,Type,Requirement or assumption,Target,Evidence method,Owner,Status
-R01,Requirement,All sheets share revision,Pass,Fusion evidence + checklist,Learner,Open
-R02,Requirement,Parts list matches assembly,Pass,Fusion evidence + checklist,Learner,Open
-R03,Requirement,Views are sufficient,Pass,Fusion evidence + checklist,Learner,Open
-R04,Requirement,Model and drawings agree,Pass,Fusion evidence + checklist,Learner,Open

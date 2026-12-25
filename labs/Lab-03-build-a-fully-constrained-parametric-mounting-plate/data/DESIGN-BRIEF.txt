@@ -1,0 +1,35 @@
+DESIGN BRIEF  ·  Lab 03: Build a Fully Constrained Parametric Mounting Plate
+Client: Harbour Vision Systems (fictional)
+
+THE CLIENT'S EMAIL
+"The mount needs a plate to sit on. We may want a wider one next month."
+
+WHAT WE KNOW
+- The plate is 120 x 80 x 8 mm.
+- Four M6 clearance holes, 6.6 mm in diameter, 12 mm from the edges.
+- One slot in the middle, 40 x 10 mm.
+- Corner radius 8 mm.
+- All eight sizes are in plate-parameters.csv.
+
+LIMITS
+- Every size has a name. No typed-in numbers in the sketch.
+- Change test: plate_w to 140 mm and slot_l to 50 mm. The holes must stay 12 mm from the edges.
+
+WHAT WE DO NOT KNOW (do not guess: ask, or write UNKNOWN)
+- The flatness the machine needs.
+
+NOT PART OF THIS JOB
+- The screws.
+- Surface finish: that comes in Lab 09.
+
+NUMBERS TO CHECK YOUR WORK AGAINST
+- Volume before the change: 72.24 cm3. After the change: 84.24 cm3.
+- Mounting_Plate_Reference.step is the finished plate, so you can compare.
+
+YOU HAND IN
+- Mounting_Plate with a fully constrained sketch
+- Eight named parameters
+- A change test: plate_w 140 mm and slot_l 50 mm
+- Volume checked against the reference part
+
+Harbour Vision Systems, its people and every figure are fictional and were written for this course.

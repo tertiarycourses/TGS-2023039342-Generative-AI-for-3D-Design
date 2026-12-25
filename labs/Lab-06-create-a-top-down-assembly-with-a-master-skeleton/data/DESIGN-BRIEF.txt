@@ -1,0 +1,33 @@
+DESIGN BRIEF  ·  Lab 06: Create a Top-Down Assembly with a Master Skeleton
+Client: Harbour Vision Systems (fictional)
+
+THE CLIENT'S EMAIL
+"Sales wants the mount in three sizes. Can you change it without starting again?"
+
+WHAT WE KNOW
+- The sensor has a round body, 30 mm in diameter.
+- The mount tilts about one axis, from -60 to +60 degrees.
+- It bolts to the machine with M6 screws on a 60 x 40 mm pattern.
+- The pivot is 45 mm above the machine face. The clamp axis is 70 mm from the pivot.
+- The technician needs 25 mm of clear space to turn the knob.
+- All sizes are in sensor-mount-parameters.csv.
+
+LIMITS
+- The pivot height, arm length and cradle size live in one master layout.
+- Parts may refer to the master, never to each other.
+- Change test: arm_length to 85 mm and cradle_od to 50 mm.
+
+WHAT WE DO NOT KNOW (do not guess: ask, or write UNKNOWN)
+- The three final sizes.
+- How stiff the base must be with the longer arm.
+
+NOT PART OF THIS JOB
+- New functions.
+
+YOU HAND IN
+- A06_Top_Down_Sensor_Mount with a Master_Layout
+- Base, arm and cradle driven by the master
+- A change test: arm_length 85 mm and cradle_od 50 mm
+- A change log that lists every part it touched
+
+Harbour Vision Systems, its people and every figure are fictional and were written for this course.

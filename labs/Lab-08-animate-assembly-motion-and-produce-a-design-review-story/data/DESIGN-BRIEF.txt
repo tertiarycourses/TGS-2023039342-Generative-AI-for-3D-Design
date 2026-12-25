@@ -1,0 +1,29 @@
+DESIGN BRIEF  ·  Lab 08: Animate Assembly Motion and Produce a Design-Review Story
+Client: Harbour Vision Systems (fictional)
+
+THE CLIENT'S EMAIL
+"I can give you three minutes on Friday. I want to know one thing: can we change the sensor and cradle without taking the mount off the machine?"
+
+WHAT WE KNOW
+- The viewer is the operations manager.
+- The meeting slot is three minutes.
+- The four parts that answer the question are the sensor, cradle nut, cradle and cradle screw.
+
+LIMITS
+- The film is under 30 seconds.
+- It has three holds.
+- review-table-sample.csv is one possible timing of 22 seconds. Make your own first.
+
+WHAT WE DO NOT KNOW (do not guess: ask, or write UNKNOWN)
+- How long a real sensor change takes.
+
+NOT PART OF THIS JOB
+- Marketing pictures.
+
+YOU HAND IN
+- A paced storyboard with three holds
+- The motion check through the full range
+- An MP4 or a set of still frames
+- A five-slide design review
+
+Harbour Vision Systems, its people and every figure are fictional and were written for this course.

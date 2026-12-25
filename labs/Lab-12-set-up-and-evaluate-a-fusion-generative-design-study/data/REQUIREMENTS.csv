@@ -1,0 +1,5 @@
+id,type,requirement,target,how_we_check,owner,status
+R1,Requirement,Preserves and obstacles reflect interfaces,Yes,Your evidence file,,Open
+R2,Requirement,Loads and constraints are defensible,Yes,Your evidence file,,Open
+R3,Requirement,Manufacturing methods are explicit,Yes,Your evidence file,,Open
+R4,Requirement,Outcome choice considers more than mass,Yes,Your evidence file,,Open

@@ -1,0 +1,6 @@
+name,expression,unit,comment
+base_t,8 mm,mm,Base thickness
+hole_pitch,80 mm,mm,Distance between the two M8 mounting holes
+boss_od,24 mm,mm,Load boss outside diameter
+wall,6 mm,mm,Rib and web thickness
+tool_dia,8 mm,mm,Smallest end mill the shop will use

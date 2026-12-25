@@ -1,0 +1,34 @@
+DESIGN BRIEF  ·  Lab 01: Turn a Business Need into an AI-Grounded Design Brief
+Client: Harbour Vision Systems (fictional)
+
+THE CLIENT'S EMAIL
+"We need a strong little bracket for the new camera. It must tilt, and our technician must be able to change the sensor quickly. Can you show us something this week?"
+
+WHAT WE KNOW
+- The sensor has a round body, 30 mm in diameter.
+- The mount tilts about one axis, from -60 to +60 degrees.
+- It bolts to the machine with M6 screws on a 60 x 40 mm pattern.
+- The line is indoors and dry. The packing machine runs two shifts.
+- The shop has a 3-axis mill. It can also buy printed or sheet-metal parts.
+
+LIMITS
+- The bolt pattern on the machine cannot change.
+- The three made parts (base, arm, cradle) should stay under 250 g together. This is a wish, not a rule.
+
+WHAT WE DO NOT KNOW (do not guess: ask, or write UNKNOWN)
+- The largest pull on the sensor cable.
+- Whether the machine plate bends under load.
+- How often the sensor is changed.
+- The budget for each mount.
+
+NOT PART OF THIS JOB
+- The sensor itself, its cable and its software.
+- Any change to the packing machine.
+
+YOU HAND IN
+- REQUIREMENTS.csv with an owner and a check for every line
+- A function tree with four or more supporting functions
+- Three concepts, scored, with one chosen
+- Claude Code connected to Fusion and tested with a 10 mm cube
+
+Harbour Vision Systems, its people and every figure are fictional and were written for this course.

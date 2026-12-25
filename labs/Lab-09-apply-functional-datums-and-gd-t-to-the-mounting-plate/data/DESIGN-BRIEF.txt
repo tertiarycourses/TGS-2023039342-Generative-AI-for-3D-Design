@@ -1,0 +1,31 @@
+DESIGN BRIEF  ·  Lab 09: Apply Functional Datums and GD&T to the Mounting Plate
+Client: Harbour Vision Systems (fictional)
+
+THE CLIENT'S EMAIL
+"A shop we have never used will cut the plate. Please send a drawing they can make it from and check it with."
+
+WHAT WE KNOW
+- The plate is the one from Lab 03: 120 x 80 x 8 mm.
+- It is screwed into tapped M6 holes in the machine.
+- Holes are 6.6 mm. The class rules are in drawing-standard.txt.
+
+LIMITS
+- Datums: A is the mounting face, B the long edge, C the short edge.
+- Position tolerance on the holes: work it out from the screw and the hole.
+
+WHAT WE DO NOT KNOW (do not guess: ask, or write UNKNOWN)
+- The measuring equipment at the shop.
+
+NOT PART OF THIS JOB
+- Release: a named person signs, not the AI.
+
+NUMBERS TO CHECK YOUR WORK AGAINST
+- The plate is screwed into tapped holes, so the two parts share the clearance: 6.6 - 6.0 = 0.6 mm, split equally, 0.3 mm each. (With a loose bolt and nut, each part could use the full 0.6 mm.)
+
+YOU HAND IN
+- An A3 drawing to the class standard
+- Datums A, B and C on the faces that locate the part
+- A position control on the four-hole pattern
+- A review log with every AI finding accepted or rejected
+
+Harbour Vision Systems, its people and every figure are fictional and were written for this course.

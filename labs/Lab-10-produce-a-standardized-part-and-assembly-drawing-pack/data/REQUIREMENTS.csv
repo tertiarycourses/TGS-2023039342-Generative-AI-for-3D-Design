@@ -1,0 +1,5 @@
+id,type,requirement,target,how_we_check,owner,status
+R1,Requirement,All sheets share revision,Yes,Your evidence file,,Open
+R2,Requirement,Parts list matches assembly,Yes,Your evidence file,,Open
+R3,Requirement,Views are sufficient,Yes,Your evidence file,,Open
+R4,Requirement,Model and drawings agree,Yes,Your evidence file,,Open

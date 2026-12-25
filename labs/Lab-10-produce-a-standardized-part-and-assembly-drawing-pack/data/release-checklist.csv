@@ -1,0 +1,11 @@
+no,check,yes_or_no,sheet,checked_by
+1,Title block complete on every sheet,,,
+2,Same revision letter on every sheet,,,
+3,Units and projection shown,,,
+4,Material and finish stated,,,
+5,Every size given once,,,
+6,Hole pattern located from datums,,,
+7,Balloon numbers match the parts list,,,
+8,Parts list matches components.csv,,,
+9,Model and drawings are the same version,,,
+10,Old revision withdrawn,,,

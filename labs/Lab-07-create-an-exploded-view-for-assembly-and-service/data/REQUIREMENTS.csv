@@ -1,0 +1,5 @@
+id,type,requirement,target,how_we_check,owner,status
+R1,Requirement,Sequence follows access,Yes,Your evidence file,,Open
+R2,Requirement,Transforms follow assembly axes,Yes,Your evidence file,,Open
+R3,Requirement,Trails are selective,Yes,Your evidence file,,Open
+R4,Requirement,Key state is readable without narration,Yes,Your evidence file,,Open

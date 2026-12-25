@@ -1,0 +1,5 @@
+id,type,requirement,target,how_we_check,owner,status
+R1,Requirement,Physical and appearance assignments are distinguished,Yes,Your evidence file,,Open
+R2,Requirement,Mass is read from current model,Yes,Your evidence file,,Open
+R3,Requirement,Trade-offs include process and cost,Yes,Your evidence file,,Open
+R4,Requirement,Renders are labelled as concept visuals,Yes,Your evidence file,,Open

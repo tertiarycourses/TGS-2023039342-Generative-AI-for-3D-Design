@@ -1,5 +1,0 @@
-ID,Type,Requirement or assumption,Target,Evidence method,Owner,Status
-R01,Requirement,Every requirement has an owner and evidence method,Pass,Fusion evidence + checklist,Learner,Open
-R02,Requirement,AI assumptions are explicit,Pass,Fusion evidence + checklist,Learner,Open
-R03,Requirement,Concept selection uses weighted criteria,Pass,Fusion evidence + checklist,Learner,Open
-R04,Requirement,Presentation leads with the recommendation,Pass,Fusion evidence + checklist,Learner,Open

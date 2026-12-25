@@ -1,0 +1,31 @@
+DESIGN BRIEF  ·  Lab 02: Conceptualize a Machinable Load-Path Bracket
+Client: Harbour Vision Systems (fictional)
+
+THE CLIENT'S EMAIL
+"Same machine, second job: a fixed bracket for the reject station. It holds a pin that takes a knock every few seconds."
+
+WHAT WE KNOW
+- Two M8 bolts hold the bracket. They are 80 mm apart.
+- A 12 mm pin sits 60 mm above the base.
+- The pin carries 250 N, straight down towards the base.
+- Sizes to use are in bracket-parameters.csv.
+
+LIMITS
+- Made on a 3-axis mill. The smallest end mill is 8 mm.
+- No pocket deeper than three times the tool diameter (24 mm).
+
+WHAT WE DO NOT KNOW (do not guess: ask, or write UNKNOWN)
+- The number of load cycles in a year.
+- The material the shop has in stock.
+
+NOT PART OF THIS JOB
+- The pin and the bolts.
+- A strength sign-off: the engineer does that.
+
+YOU HAND IN
+- A Fusion concept with two bolt faces and one pin boss
+- Two ribs that follow the force
+- A tool-access check for every pocket
+- Front, isometric and section pictures
+
+Harbour Vision Systems, its people and every figure are fictional and were written for this course.

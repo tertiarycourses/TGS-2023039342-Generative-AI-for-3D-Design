@@ -1,5 +1,0 @@
-ID,Type,Requirement or assumption,Target,Evidence method,Owner,Status
-R01,Requirement,All requirements trace to evidence,Pass,Fusion evidence + checklist,Learner,Open
-R02,Requirement,Model and drawings are current,Pass,Fusion evidence + checklist,Learner,Open
-R03,Requirement,AI outputs are verified,Pass,Fusion evidence + checklist,Learner,Open
-R04,Requirement,Presentation asks for a clear decision,Pass,Fusion evidence + checklist,Learner,Open

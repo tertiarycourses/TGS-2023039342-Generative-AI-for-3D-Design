@@ -1,0 +1,5 @@
+id,type,requirement,target,how_we_check,owner,status
+R1,Requirement,Three interfaces are dimensioned,Yes,Your evidence file,,Open
+R2,Requirement,Load path is visible,Yes,Your evidence file,,Open
+R3,Requirement,No unreachable pocket,Yes,Your evidence file,,Open
+R4,Requirement,Radii and stock strategy are credible,Yes,Your evidence file,,Open

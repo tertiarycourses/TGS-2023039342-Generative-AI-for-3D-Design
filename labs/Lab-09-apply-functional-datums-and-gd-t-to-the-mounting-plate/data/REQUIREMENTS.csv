@@ -1,0 +1,5 @@
+id,type,requirement,target,how_we_check,owner,status
+R1,Requirement,Datums reflect assembly,Yes,Your evidence file,,Open
+R2,Requirement,Hole pattern is located,Yes,Your evidence file,,Open
+R3,Requirement,No duplicate dimensions,Yes,Your evidence file,,Open
+R4,Requirement,Tolerance is manufacturable and inspectable,Yes,Your evidence file,,Open

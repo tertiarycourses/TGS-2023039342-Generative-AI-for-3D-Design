@@ -1,0 +1,5 @@
+id,type,requirement,target,how_we_check,owner,status
+R1,Requirement,All requirements trace to evidence,Yes,Your evidence file,,Open
+R2,Requirement,Model and drawings are current,Yes,Your evidence file,,Open
+R3,Requirement,AI outputs are verified,Yes,Your evidence file,,Open
+R4,Requirement,Presentation asks for a clear decision,Yes,Your evidence file,,Open

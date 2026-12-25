@@ -1,0 +1,5 @@
+id,type,requirement,target,how_we_check,owner,status
+R1,Requirement,Sketch is fully constrained,Yes,Your evidence file,,Open
+R2,Requirement,Named parameters control critical geometry,Yes,Your evidence file,,Open
+R3,Requirement,Pattern/mirror replaces duplicates,Yes,Your evidence file,,Open
+R4,Requirement,Timeline is warning-free,Yes,Your evidence file,,Open

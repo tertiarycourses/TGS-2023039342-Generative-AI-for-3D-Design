@@ -1,0 +1,35 @@
+DESIGN BRIEF  ·  Lab 05: Build a Bottom-Up Adjustable Sensor Mount Assembly
+Client: Harbour Vision Systems (fictional)
+
+THE CLIENT'S EMAIL
+"Here are the parts as STEP files. Please show us that they fit and that the arm moves the way we asked."
+
+WHAT WE KNOW
+- The sensor has a round body, 30 mm in diameter.
+- The mount tilts about one axis, from -60 to +60 degrees.
+- It bolts to the machine with M6 screws on a 60 x 40 mm pattern.
+- The pivot is 45 mm above the machine face. The clamp axis is 70 mm from the pivot.
+- The technician needs 25 mm of clear space to turn the knob.
+- Nine parts are in the data/step folder.
+- The joints we expect are in joint-table.csv.
+
+LIMITS
+- The base never moves.
+- Only the arm tilts. Every other part is fixed to its neighbour.
+
+WHAT WE DO NOT KNOW (do not guess: ask, or write UNKNOWN)
+- The tightening torque of the knob.
+
+NOT PART OF THIS JOB
+- Changes to the shape of any part.
+
+NUMBERS TO CHECK YOUR WORK AGAINST
+- With the supplied parts and correct joints there is no overlap at -60, 0 or +60 degrees.
+
+YOU HAND IN
+- A05_Sensor_Mount_Assembly with nine named components
+- One revolute joint with limits, and rigid joints for the rest
+- Interference results at -60, 0 and +60 degrees
+- A joint table and a parts list
+
+Harbour Vision Systems, its people and every figure are fictional and were written for this course.

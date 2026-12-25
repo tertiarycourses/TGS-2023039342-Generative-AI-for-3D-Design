@@ -1,0 +1,202 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab Prompts | Generative AI for 3D Design</title><style>:root{--ink:#21201C;--muted:#6B6862;--acc:#C2603F;--teal:#3A7D7B;--rule:#E3DFD6;--bg:#FAF9F5;--panel:#FFFFFF;--code:#2B2924}
+*{box-sizing:border-box}body{font-family:Calibri,'Segoe UI',Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5;font-size:16px;margin:0}
+h1,h2,h3{font-family:Cambria,Georgia,serif;line-height:1.2}h1{font-size:30px;margin:6px 0}h2{font-size:21px;margin:22px 0 8px;border-bottom:1px solid var(--rule);padding-bottom:4px}h3{font-size:16.5px;margin:0 0 6px}
+.wrap{max-width:860px;margin:auto;padding:22px}.k{color:var(--acc);font-weight:700;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;margin:0}.meta{color:var(--muted);font-size:14px}
+.hook{font-family:Cambria,Georgia,serif;font-size:18px;font-style:italic}.step{background:var(--panel);border:1px solid var(--rule);border-radius:9px;padding:12px 14px;margin:10px 0;break-inside:avoid}
+pre{background:var(--code);color:#F1EDE4;padding:11px 13px;border-radius:7px;white-space:pre-wrap;word-wrap:break-word;overflow-wrap:anywhere;font:12.5px/1.45 Menlo,Consolas,monospace;margin:7px 0}
+pre.cmd{background:#16302F}.exp{color:#2D6664;font-size:14.5px;margin:6px 0 0}.shot{background:#F6E7DF;border-left:4px solid var(--acc);padding:7px 11px;border-radius:5px;font-weight:700;font-size:14px;margin:7px 0 0}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:6px 0}th,td{border:1px solid var(--rule);padding:6px 8px;vertical-align:top;background:#fff;text-align:left}th{background:#21201C;color:#fff}
+.card{background:#21201C;color:#E8E5DE;padding:10px 13px;border-radius:8px;margin:10px 0}.note{background:#fff;border:1px dashed var(--acc);padding:9px 12px;border-radius:8px;font-size:14px}.foot{color:var(--muted);font-size:12px;margin-top:20px;border-top:1px solid var(--rule);padding-top:8px}
+code{font:13px Menlo,Consolas,monospace}a{color:var(--acc)}
+.wrap{max-width:900px;padding:24px 16px 70px}nav{position:sticky;top:0;z-index:2;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--rule);display:flex;gap:6px;flex-wrap:wrap}
+nav a{padding:6px 11px;border:1.5px solid var(--rule);border-radius:22px;text-decoration:none;font-weight:600;font-size:14.5px;color:var(--ink);background:#fff}nav a:hover{border-color:var(--acc)}
+.lab{padding-top:26px;scroll-margin-top:96px}.prompt{background:var(--panel);border:1px solid var(--rule);border-left:4px solid var(--acc);border-radius:10px;margin:0 0 14px;overflow:hidden}
+.prompt header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px}.ptool{display:block;font-size:13px;color:var(--muted)}.prompt pre{margin:0 14px 12px}.prompt .exp{margin:0 14px 12px;font-size:14.5px}.sb{margin:0 0 8px;font-size:15px}
+.plain{background:#fff;border:1px solid var(--rule);border-radius:10px;padding:10px 14px;margin:0 0 14px}.plain p{margin:5px 0;font-size:14.5px}
+.copy{font:inherit;font-weight:700;padding:9px 20px;min-height:44px;border:0;border-radius:8px;background:#A94F31;color:#fff;cursor:pointer;flex:none}.copy:hover{background:#8C3F26}.copy:focus-visible{outline:3px solid #21201C;outline-offset:2px}.copy.done{background:#2D6664}
+.check{background:#21201C;color:#E8E5DE;padding:10px 14px;border-radius:10px}.intro{margin:18px 0;padding:14px 18px;border:2px dashed var(--acc);border-radius:12px;background:#fff}
+#status{position:fixed;bottom:16px;right:16px;background:#21201C;color:#fff;padding:8px 14px;border-radius:8px;opacity:0;transition:opacity .2s}#status.on{opacity:1}
+@media(max-width:600px){nav{flex-wrap:nowrap;overflow:auto}nav a{flex:none}h1{font-size:26px}.prompt header{align-items:flex-start}}
+</style></head><body><main class="wrap" id="top"><p class="k">TGS-2023039342 · Version 7.0</p><h1>Lab Prompts: Copy, Paste, Check</h1>
+<p class="meta">Generative AI for 3D Design. Thirteen labs, one sensor mount. Press <b>Copy</b>, paste the prompt, then check the answer in Fusion. This page works offline.</p>
+<div class="intro"><b>Get the course folder first.</b> <a href="https://github.com/tertiarycourses/TGS-2023039342-Generative-AI-for-3D-Design/archive/refs/heads/main.zip">Download the course ZIP</a> and unzip it to a short path, such as Desktop. Each folder in <code>labs/</code> holds a PDF with the steps, the data, any scripts and an empty <code>outputs/</code> folder.<br><b>No Claude Code?</b> Every lab PDF has a route by hand.</div>
+<nav aria-label="Labs"><a href='#connect'>Connect</a><a href='#lab-01'>Lab 01</a><a href='#lab-02'>Lab 02</a><a href='#lab-03'>Lab 03</a><a href='#lab-04'>Lab 04</a><a href='#lab-05'>Lab 05</a><a href='#lab-06'>Lab 06</a><a href='#lab-07'>Lab 07</a><a href='#lab-08'>Lab 08</a><a href='#lab-09'>Lab 09</a><a href='#lab-10'>Lab 10</a><a href='#lab-11'>Lab 11</a><a href='#lab-12'>Lab 12</a><a href='#lab-13'>Lab 13</a></nav><section class='lab' id='connect'><p class='k'>Once per computer · about ten minutes</p><h2>Connect Claude Code to Fusion</h2><div class='plain'><b>1. In Fusion</b><p>Open Preferences, then General, then API. Tick <b>Fusion MCP Server (runs locally on this device)</b> and click OK. Keep Fusion open.</p></div><div class='prompt'><header><div><b>2. Tell Claude Code where the server is</b><span class='ptool'>Type in a terminal</span></div><button class='copy' type='button' aria-label='Copy: 2. Tell Claude Code where the server is, Connect'>Copy</button></header><pre>claude mcp add --transport http fusion http://127.0.0.1:27182/mcp</pre><p class='exp'>✓ Claude Code confirms that it added the server.</p></div><div class='prompt'><header><div><b>3. Check the link</b><span class='ptool'>Start claude in your lab folder, then type this</span></div><button class='copy' type='button' aria-label='Copy: 3. Check the link, Connect'>Copy</button></header><pre>/mcp</pre><p class='exp'>✓ The fusion server shows as connected.</p></div><div class='plain'><p>If it fails: open Fusion first, then type /mcp again. If the port is different, copy the address shown in Fusion. Source: <a href='https://help.autodesk.com/view/fusion360/ENU/?guid=ADSKMCP_FusionDesktopMcp_connecting_to_the_fusion_mcp_server_html'>Autodesk Help, Connecting to the Fusion MCP server</a>, read 25 December 2026.</p></div></section><section class='lab' id='lab-01'><p class='k'>Lab 01 · Topic 1 · 90 min · LO1</p><h2>Turn a Business Need into an AI-Grounded Design Brief</h2><p class='hook'>Turn one messy client email into requirements you can measure, then choose a concept you can defend.</p><p class='files'><a href='../labs/Lab-01-turn-a-business-need-into-an-ai-grounded-design-brief/LAB-01-Instructions.pdf'>Instructions PDF</a> · <a href='../labs/Lab-01-turn-a-business-need-into-an-ai-grounded-design-brief/data/'>Data</a></p><p class='sb'><b>Step 2.</b> Create a Fusion project named AI3D-Sensor-Mount and a matching evidence folder. Connect Claude Code to Fusion and test it with a 10 mm cube.</p><div class='prompt'><header><div><b>Test the link to Fusion</b><span class='ptool'>Paste into Claude Code, started in this lab folder</span></div><button class='copy' type='button' aria-label='Copy: Test the link to Fusion, Lab 01'>Copy</button></header><pre>Create a 10 mm cube in a new Fusion design.
+Then tell me its size on each side and the units
+the design uses.</pre><p class='exp'>✓ A cube you can measure: 10 mm on each side. If it is 100 mm, look for a unit mistake.</p></div><p class='sb'><b>Step 3.</b> Ask Claude Code to sort the brief into requirements, constraints, preferences, assumptions and missing information.</p><div class='prompt'><header><div><b>Sort the brief without inventing numbers</b><span class='ptool'>Paste into Claude Code, started in this lab folder</span></div><button class='copy' type='button' aria-label='Copy: Sort the brief without inventing numbers, Lab 01'>Copy</button></header><pre>Read DESIGN-BRIEF.txt in the data folder.
+Fill REQUIREMENTS.csv. One line per item.
+Type is one of: Requirement, Constraint,
+Preference, Assumption, Missing.
+Rules:
+- Quote the words in the brief that support it.
+- If the brief gives no number, write UNKNOWN.
+- Never invent a load, standard or tolerance.
+Then list the five questions I must ask the client.
+Show me the table before you save it.</pre><p class='exp'>✓ A table you can trace line by line to the brief, with UNKNOWN where the client gave no figure.</p></div><p class='check'><b>Done when:</b> A reviewer can trace the chosen concept to requirements and can identify what remains unverified.</p><p><a href='#top'>Back to the top</a></p></section><section class='lab' id='lab-02'><p class='k'>Lab 02 · Topic 1 · 50 min · LO1</p><h2>Conceptualize a Machinable Load-Path Bracket</h2><p class='hook'>Draw the force first. Then let the metal follow it, and leave room for the cutter.</p><p class='files'><a href='../labs/Lab-02-conceptualize-a-machinable-load-path-bracket/LAB-02-Instructions.pdf'>Instructions PDF</a> · <a href='../labs/Lab-02-conceptualize-a-machinable-load-path-bracket/data/'>Data</a> · <a href='../labs/Lab-02-conceptualize-a-machinable-load-path-bracket/scripts/'>Scripts</a></p><p class='sb'><b>Step 2.</b> Set the units to millimetres. Import bracket-parameters.csv: base_t, hole_pitch, boss_od, wall and tool_dia.</p><div class='prompt'><header><div><b>Import the numbers from bracket-parameters.csv</b><span class='ptool'>Paste into Claude Code, started in this lab folder</span></div><button class='copy' type='button' aria-label='Copy: Import the numbers from bracket-parameters.csv, Lab 02'>Copy</button></header><pre>Read import_parameters.py in the scripts folder and
+data/bracket-parameters.csv
+Tell me in three lines what the script reads and
+what it changes.
+Then wait for my OK. After I say yes, run it on the
+active Fusion design with the full path of the CSV.
+List every parameter it made or changed.</pre><p class='exp'>✓ 5 user parameters, in millimetres. Check two of them in Modify &gt; Change Parameters.</p></div><p class='sb'><b>Step 9.</b> Ask the AI tool to review the model against the requirement and DFM checklist; verify each claim in Fusion.</p><div class='prompt'><header><div><b>Review my bracket like a machinist</b><span class='ptool'>Paste into Claude Code, started in this lab folder</span></div><button class='copy' type='button' aria-label='Copy: Review my bracket like a machinist, Lab 02'>Copy</button></header><pre>Look at the active Fusion design. Do not change it.
+The part will be cut on a 3-axis mill.
+Smallest end mill: 8 mm.
+Check and report in a table:
+1. Inside corners with a radius under 4 mm
+2. Pockets deeper than 3 x the tool diameter
+3. Faces the tool cannot reach from above
+4. How many times the part must be turned
+For each finding give the feature name and
+the measured value. Write UNSURE if you
+cannot measure it.</pre><p class='exp'>✓ A short table with feature names and measured values. Check two of them with Inspect &gt; Measure.</p></div><p class='check'><b>Done when:</b> The parameter set regenerates without errors and the concept passes the supplied DFM checklist.</p><p><a href='#top'>Back to the top</a></p></section><section class='lab' id='lab-03'><p class='k'>Lab 03 · Topic 2 · 75 min · LO2</p><h2>Build a Fully Constrained Parametric Mounting Plate</h2><p class='hook'>Eight named numbers, one sketch. Change two of them and the plate must still be right.</p><p class='files'><a href='../labs/Lab-03-build-a-fully-constrained-parametric-mounting-plate/LAB-03-Instructions.pdf'>Instructions PDF</a> · <a href='../labs/Lab-03-build-a-fully-constrained-parametric-mounting-plate/data/'>Data</a> · <a href='../labs/Lab-03-build-a-fully-constrained-parametric-mounting-plate/scripts/'>Scripts</a></p><p class='sb'><b>Step 2.</b> Import plate-parameters.csv: plate_w, plate_h, plate_t, edge, slot_l, slot_w, corner_r and hole_d.</p><div class='prompt'><header><div><b>Import the numbers from plate-parameters.csv</b><span class='ptool'>Paste into Claude Code, started in this lab folder</span></div><button class='copy' type='button' aria-label='Copy: Import the numbers from plate-parameters.csv, Lab 03'>Copy</button></header><pre>Read import_parameters.py in the scripts folder and
+data/plate-parameters.csv
+Tell me in three lines what the script reads and
+what it changes.
+Then wait for my OK. After I say yes, run it on the
+active Fusion design with the full path of the CSV.
+List every parameter it made or changed.</pre><p class='exp'>✓ 8 user parameters, in millimetres. Check two of them in Modify &gt; Change Parameters.</p></div><p class='sb'><b>Step 9.</b> Change plate_w to 140 mm and slot_l to 50 mm. Fix any lost reference or failed feature.</p><div class='prompt'><header><div><b>Test my plate, then put it back</b><span class='ptool'>Paste into Claude Code, started in this lab folder</span></div><button class='copy' type='button' aria-label='Copy: Test my plate, then put it back, Lab 03'>Copy</button></header><pre>In the active Fusion design:
+1. Save the values of plate_w and slot_l.
+2. Report the volume in cm3 and any timeline
+   warning.
+3. Set plate_w to 140 mm and slot_l to 50 mm.
+4. Report the volume and any warning again.
+5. Check that all four holes are still 12 mm
+   from the edges.
+6. Put both values back to what they were.
+Show me the script before you run it.</pre><p class='exp'>✓ 72.24 cm³ before and 84.24 cm³ after, no warnings, and the holes still 12 mm from the edges.</p></div><p class='check'><b>Done when:</b> Two parameter changes regenerate the part without warnings and preserve symmetry and hole location intent.</p><p><a href='#top'>Back to the top</a></p></section><section class='lab' id='lab-04'><p class='k'>Lab 04 · Topic 2 · 45 min · LO2</p><h2>Create an AI-Assisted Sensor Housing with Solid and Form Tools</h2><p class='hook'>Use solid tools for what must fit and Form tools for what a hand must hold.</p><p class='files'><a href='../labs/Lab-04-create-an-ai-assisted-sensor-housing-with-solid-and-form-tools/LAB-04-Instructions.pdf'>Instructions PDF</a> · <a href='../labs/Lab-04-create-an-ai-assisted-sensor-housing-with-solid-and-form-tools/data/'>Data</a> · <a href='../labs/Lab-04-create-an-ai-assisted-sensor-housing-with-solid-and-form-tools/scripts/'>Scripts</a></p><p class='sb'><b>Step 2.</b> Import housing-parameters.csv: board envelope, wall, clearance and boss size.</p><div class='prompt'><header><div><b>Import the numbers from housing-parameters.csv</b><span class='ptool'>Paste into Claude Code, started in this lab folder</span></div><button class='copy' type='button' aria-label='Copy: Import the numbers from housing-parameters.csv, Lab 04'>Copy</button></header><pre>Read import_parameters.py in the scripts folder and
+data/housing-parameters.csv
+Tell me in three lines what the script reads and
+what it changes.
+Then wait for my OK. After I say yes, run it on the
+active Fusion design with the full path of the CSV.
+List every parameter it made or changed.</pre><p class='exp'>✓ 6 user parameters, in millimetres. Check two of them in Modify &gt; Change Parameters.</p></div><p class='sb'><b>Step 8.</b> Ask AI for likely failure points at the split, boss roots, vents, and cable exit; validate them visually and dimensionally.</p><div class='prompt'><header><div><b>What could break in this housing?</b><span class='ptool'>Paste into Claude Code, started in this lab folder</span></div><button class='copy' type='button' aria-label='Copy: What could break in this housing?, Lab 04'>Copy</button></header><pre>Read the active Fusion design. Do not change it.
+It is a two-part printed housing.
+Required wall: 2.0 mm. Required gap: 0.5 mm.
+List the five most likely weak points at:
+the split line, the boss roots, the vents and
+the cable exit.
+For each one give:
+- the feature name in my timeline
+- what could go wrong in use
+- how I can check it in Fusion
+Do not claim any strength value.</pre><p class='exp'>✓ Five weak points tied to real feature names, each with a check you can do with Section Analysis or Measure.</p></div><p class='check'><b>Done when:</b> The housing updates to a new sensor envelope, retains minimum wall thickness, and has no timeline warnings.</p><p><a href='#top'>Back to the top</a></p></section><section class='lab' id='lab-05'><p class='k'>Lab 05 · Topic 3 · 75 min · LO3</p><h2>Build a Bottom-Up Adjustable Sensor Mount Assembly</h2><p class='hook'>Nine parts, one moving joint. Everything else must stay still, and you must prove it.</p><p class='files'><a href='../labs/Lab-05-build-a-bottom-up-adjustable-sensor-mount-assembly/LAB-05-Instructions.pdf'>Instructions PDF</a> · <a href='../labs/Lab-05-build-a-bottom-up-adjustable-sensor-mount-assembly/data/'>Data</a> · <a href='../labs/Lab-05-build-a-bottom-up-adjustable-sensor-mount-assembly/scripts/'>Scripts</a></p><p class='sb'><b>Step 3.</b> Insert Base, Spacer, Arm, Cradle, Sensor and the four fastener parts. Do it by hand or with insert_parts.py.</p><div class='prompt'><header><div><b>Bring in the nine parts</b><span class='ptool'>Paste into Claude Code, started in this lab folder</span></div><button class='copy' type='button' aria-label='Copy: Bring in the nine parts, Lab 05'>Copy</button></header><pre>Read insert_parts.py in the scripts folder.
+Tell me in three lines what it does.
+Check that the active design is new and empty.
+Then wait for my OK. After I say yes, run it with the
+full path of the data/step folder.
+List the parts it added and say which is grounded.</pre><p class='exp'>✓ Nine components with clear names. Base is grounded.</p></div><p class='sb'><b>Step 9.</b> Check interference at -60, 0 and +60 degrees, by hand or with check_assembly.py.</p><div class='prompt'><header><div><b>Check the mount at three angles</b><span class='ptool'>Paste into Claude Code, started in this lab folder</span></div><button class='copy' type='button' aria-label='Copy: Check the mount at three angles, Lab 05'>Copy</button></header><pre>The active design is my sensor mount assembly.
+Read check_assembly.py in the scripts folder
+and explain in three lines what it does.
+Then, for the joint named Pivot:
+1. Set -60 degrees and run the check.
+2. Set 0 degrees and run the check.
+3. Set +60 degrees and run the check.
+Save each result in its own folder.
+Tell me every overlapping pair and its volume.
+Leave the joint at 0 degrees.</pre><p class='exp'>✓ Three sets of files. With the supplied parts and correct joints there are no overlapping pairs.</p></div><p class='check'><b>Done when:</b> The assembly has only intended degrees of freedom, no critical interference, and an intelligible component tree.</p><p><a href='#top'>Back to the top</a></p></section><section class='lab' id='lab-06'><p class='k'>Lab 06 · Topic 3 · 90 min · LO3</p><h2>Create a Top-Down Assembly with a Master Skeleton</h2><p class='hook'>Change one number in the master sketch. Three parts must follow, and nothing may break.</p><p class='files'><a href='../labs/Lab-06-create-a-top-down-assembly-with-a-master-skeleton/LAB-06-Instructions.pdf'>Instructions PDF</a> · <a href='../labs/Lab-06-create-a-top-down-assembly-with-a-master-skeleton/data/'>Data</a> · <a href='../labs/Lab-06-create-a-top-down-assembly-with-a-master-skeleton/scripts/'>Scripts</a></p><p class='sb'><b>Step 2.</b> Create a Master_Layout component with sketches for the mounting plane, pivot axis, sensor envelope, and motion envelope.</p><div class='prompt'><header><div><b>Plan my master sketch before I draw</b><span class='ptool'>Paste into Claude Code, started in this lab folder</span></div><button class='copy' type='button' aria-label='Copy: Plan my master sketch before I draw, Lab 06'>Copy</button></header><pre>I will rebuild my sensor mount top-down.
+Read the parameters in
+data/sensor-mount-parameters.csv
+Make a table with these columns:
+interface | owner | who uses it | parameter
+Cover: mounting face, pivot axis, arm length,
+sensor envelope, tool space at the knob.
+Rules:
+- One owner per interface.
+- Parts may refer to the master, never to
+  each other.
+Do not touch my design yet.</pre><p class='exp'>✓ Five rows, one owner each. If two parts share an owner, ask why before you draw.</p></div><p class='sb'><b>Step 3.</b> Import sensor-mount-parameters.csv. It holds pivot_height, arm_length, cradle_od and service_clearance.</p><div class='prompt'><header><div><b>Import the numbers from sensor-mount-parameters.csv</b><span class='ptool'>Paste into Claude Code, started in this lab folder</span></div><button class='copy' type='button' aria-label='Copy: Import the numbers from sensor-mount-parameters.csv, Lab 06'>Copy</button></header><pre>Read import_parameters.py in the scripts folder and
+data/sensor-mount-parameters.csv
+Tell me in three lines what the script reads and
+what it changes.
+Then wait for my OK. After I say yes, run it on the
+active Fusion design with the full path of the CSV.
+List every parameter it made or changed.</pre><p class='exp'>✓ 13 user parameters, in millimetres. Check two of them in Modify &gt; Change Parameters.</p></div><p class='check'><b>Done when:</b> A master-parameter change updates all three major components without circular references or unexplained errors.</p><p><a href='#top'>Back to the top</a></p></section><section class='lab' id='lab-07'><p class='k'>Lab 07 · Topic 4 · 60 min · LO4</p><h2>Create an Exploded View for Assembly and Service</h2><p class='hook'>Write the order on paper, check it, then let Claude move the parts.</p><p class='files'><a href='../labs/Lab-07-create-an-exploded-view-for-assembly-and-service/LAB-07-Instructions.pdf'>Instructions PDF</a> · <a href='../labs/Lab-07-create-an-exploded-view-for-assembly-and-service/data/'>Data</a> · <a href='../labs/Lab-07-create-an-exploded-view-for-assembly-and-service/scripts/'>Scripts</a></p><p class='sb'><b>Step 4.</b> Route A: ask Claude Code to check the table and run exploded_view.py. Route B: move each part by hand with Transform Components.</p><div class='prompt'><header><div><b>Generate the exploded view</b><span class='ptool'>Paste into Claude Code, started in this lab folder</span></div><button class='copy' type='button' aria-label='Copy: Generate the exploded view, Lab 07'>Copy</button></header><pre>The active design is my sensor mount assembly.
+Read explode-table.csv and exploded_view.py
+in this lab folder.
+1. Match every name in the table to a component
+   in my design. Stop if one is missing.
+2. For each row, tell me if the part would pass
+   through another part on its way out.
+3. Show me the plan and wait for my OK.
+4. Then run the script to add a storyboard
+   named Service_Explode with trail lines.
+If moveComponent is not available, say so.
+I will explode it by hand from the same table.</pre><p class='exp'>✓ A new storyboard with eight moves in 12.5 seconds. The base does not move, and no part passes through another.</p></div><p class='check'><b>Done when:</b> A new reviewer can explain the component relationship and removal sequence from the final view and storyboard.</p><p><a href='#top'>Back to the top</a></p></section><section class='lab' id='lab-08'><p class='k'>Lab 08 · Topic 4 · 65 min · LO4</p><h2>Animate Assembly Motion and Produce a Design-Review Story</h2><p class='hook'>A good animation answers one question. Decide the question first.</p><p class='files'><a href='../labs/Lab-08-animate-assembly-motion-and-produce-a-design-review-story/LAB-08-Instructions.pdf'>Instructions PDF</a> · <a href='../labs/Lab-08-animate-assembly-motion-and-produce-a-design-review-story/data/'>Data</a> · <a href='../labs/Lab-08-animate-assembly-motion-and-produce-a-design-review-story/scripts/'>Scripts</a></p><p class='sb'><b>Step 5.</b> Adjust action durations so complex relationships move more slowly than simple travel.</p><div class='prompt'><header><div><b>Pace my service animation</b><span class='ptool'>Paste into Claude Code, started in this lab folder</span></div><button class='copy' type='button' aria-label='Copy: Pace my service animation, Lab 08'>Copy</button></header><pre>Read explode-table.csv.
+Audience: operations manager, 3 minutes.
+Question: can the sensor and cradle be changed
+while the mount stays on the machine?
+Rewrite start_s and end_s:
+- Simple slides take 1 second.
+- Screws and nuts take 2 seconds.
+- Hold at least 2 seconds after the sensor is out,
+  after the clamp is off, and at the end.
+- Total length under 30 seconds.
+Only use the first four rows for the answer.
+Save it as review-table.csv.</pre><p class='exp'>✓ A new table under 30 seconds with three holds. The first four rows (sensor, nut, cradle, screw) answer the question.</p></div><p class='sb'><b>Step 9.</b> Export the animation and still evidence frames using consistent names.</p><div class='prompt'><header><div><b>Publish the film</b><span class='ptool'>Paste into Claude Code, started in this lab folder</span></div><button class='copy' type='button' aria-label='Copy: Publish the film, Lab 08'>Copy</button></header><pre>Use exploded_view.py with review-table.csv.
+Name the storyboard Service_Review.
+Set VIDEO_FOLDER to my outputs folder.
+Before you run it, tell me:
+- the total length in seconds
+- the file name and size in pixels
+After it runs, check that the file is there.
+If publishing is not available, list the clicks
+for Publish Video in the Animation workspace.</pre><p class='exp'>✓ One MP4 at 1920 x 1080, or the clicks to publish it by hand.</p></div><p class='check'><b>Done when:</b> The animation communicates one credible sequence and exposes at least one verified design insight.</p><p><a href='#top'>Back to the top</a></p></section><section class='lab' id='lab-09'><p class='k'>Lab 09 · Topic 5 · 90 min · LO5</p><h2>Apply Functional Datums and GD&amp;T to the Mounting Plate</h2><p class='hook'>Tell the inspector where to start measuring, then what must be true.</p><p class='files'><a href='../labs/Lab-09-apply-functional-datums-and-gd-t-to-the-mounting-plate/LAB-09-Instructions.pdf'>Instructions PDF</a> · <a href='../labs/Lab-09-apply-functional-datums-and-gd-t-to-the-mounting-plate/data/'>Data</a></p><p class='sb'><b>Step 9.</b> Export the sheet as plate-drawing.pdf, run the AI review prompt, then check each finding against the standard and the model.</p><div class='prompt'><header><div><b>Review my drawing, do not approve it</b><span class='ptool'>Paste into Claude Code, started in this lab folder</span></div><button class='copy' type='button' aria-label='Copy: Review my drawing, do not approve it, Lab 09'>Copy</button></header><pre>Read plate-drawing.pdf and drawing-standard.txt.
+You are a careful drawing checker.
+You may not approve the drawing.
+Make a table:
+finding | where on the sheet | rule | question
+Look for:
+- sizes that are missing or given twice
+- a hole pattern with no datum
+- a control with no datum where it needs one
+- units, projection or revision not stated
+Write NOT VISIBLE if you cannot read an area.</pre><p class='exp'>✓ A list of questions with places on the sheet. Reject at least one finding, with a reason.</p></div><p class='check'><b>Done when:</b> An independent reviewer can set up the datum frame and inspect every critical feature without inventing a measurement basis.</p><p><a href='#top'>Back to the top</a></p></section><section class='lab' id='lab-10'><p class='k'>Lab 10 · Topic 5 · 80 min · LO5</p><h2>Produce a Standardized Part and Assembly Drawing Pack</h2><p class='hook'>One pack, one revision, no contradictions between the sheets.</p><p class='files'><a href='../labs/Lab-10-produce-a-standardized-part-and-assembly-drawing-pack/LAB-10-Instructions.pdf'>Instructions PDF</a> · <a href='../labs/Lab-10-produce-a-standardized-part-and-assembly-drawing-pack/data/'>Data</a> · <a href='../labs/Lab-10-produce-a-standardized-part-and-assembly-drawing-pack/scripts/'>Scripts</a></p><p class='sb'><b>Step 9.</b> Complete the drawing release checklist and resolve every mismatch or missing field.</p><div class='prompt'><header><div><b>Does the pack agree with the model?</b><span class='ptool'>Paste into Claude Code, started in this lab folder</span></div><button class='copy' type='button' aria-label='Copy: Does the pack agree with the model?, Lab 10'>Copy</button></header><pre>The active design is my sensor mount.
+Read components.csv (from check_assembly.py)
+and parts-list.csv (exported from my drawing).
+Compare them and report:
+- parts in the model but not on the list
+- parts on the list but not in the model
+- wrong quantities
+- names that do not match exactly
+Then draft one revision row:
+rev | what changed | why | sheets touched
+Leave the date and the approver empty.</pre><p class='exp'>✓ No differences, or a short list to fix. You fill in the date and the approver yourself.</p></div><p class='check'><b>Done when:</b> The drawing pack is internally consistent, revision controlled, and supports assembly plus inspection without model access.</p><p><a href='#top'>Back to the top</a></p></section><section class='lab' id='lab-11'><p class='k'>Lab 11 · Topic 6 · 60 min · LO6</p><h2>Compare Materials, Mass Properties, and Product Renders</h2><p class='hook'>Shiny is not strong. Check what the model is made of before you say what it weighs.</p><p class='files'><a href='../labs/Lab-11-compare-materials-mass-properties-and-product-renders/LAB-11-Instructions.pdf'>Instructions PDF</a> · <a href='../labs/Lab-11-compare-materials-mass-properties-and-product-renders/data/'>Data</a> · <a href='../labs/Lab-11-compare-materials-mass-properties-and-product-renders/scripts/'>Scripts</a></p><p class='sb'><b>Step 6.</b> Use the AI tool to structure a comparison across performance, environment, process, cost, and supply risk.</p><div class='prompt'><header><div><b>Compare materials, mark what we do not know</b><span class='ptool'>Paste into Claude Code, started in this lab folder</span></div><button class='copy' type='button' aria-label='Copy: Compare materials, mark what we do not know, Lab 11'>Copy</button></header><pre>Read components.csv and material-data.csv.
+For the base, arm and cradle, compare:
+Aluminium 6061, POM-C, Stainless steel 304.
+Table columns:
+material | total mass g | process | strength |
+cost | lead time | risk
+Rules:
+- Mass = volume x density. Show the sum.
+- If a cell has no source, write UNKNOWN.
+- Do not use strength numbers from memory.
+End with three questions for the supplier.</pre><p class='exp'>✓ About 212 g for aluminium, 111 g for acetal and 628 g for stainless steel, with UNKNOWN in the cost cells.</p></div><p class='check'><b>Done when:</b> The recommendation separates measured model properties, source-backed material facts, assumptions, and visual styling.</p><p><a href='#top'>Back to the top</a></p></section><section class='lab' id='lab-12'><p class='k'>Lab 12 · Topic 6 · 60 min · LO6</p><h2>Set Up and Evaluate a Fusion Generative Design Study</h2><p class='hook'>The solver will answer the question you ask. Ask the right one.</p><p class='files'><a href='../labs/Lab-12-set-up-and-evaluate-a-fusion-generative-design-study/LAB-12-Instructions.pdf'>Instructions PDF</a> · <a href='../labs/Lab-12-set-up-and-evaluate-a-fusion-generative-design-study/data/'>Data</a></p><p class='sb'><b>Step 9.</b> Generate outcomes or load the supplied outcome set; filter and compare mass, safety factor, displacement, method, and material.</p><div class='prompt'><header><div><b>Filter the outcomes, keep the trade-offs</b><span class='ptool'>Paste into Claude Code, started in this lab folder</span></div><button class='copy' type='button' aria-label='Copy: Filter the outcomes, keep the trade-offs, Lab 12'>Copy</button></header><pre>Read generative-outcomes-sample.csv.
+Limits:
+- safety factor 2.0 or more
+- displacement 0.30 mm or less
+- the shop owns a 3-axis mill, no metal printer
+1. Drop outcomes that fail a limit. Say which.
+2. Compare the rest on mass, method and
+   displacement.
+3. Name two that differ, not two that look alike.
+4. List what must be proved before release.
+Do not call any outcome the best.</pre><p class='exp'>✓ O1 and O5 fail displacement, O4 and O5 fail the safety factor. O2, O3 and O6 are left to compare.</p></div><p class='check'><b>Done when:</b> The study can be audited from inputs to shortlist, and the learner can explain why the selected outcome is not yet release-ready.</p><p><a href='#top'>Back to the top</a></p></section><section class='lab' id='lab-13'><p class='k'>Lab 13 · Topic 6 · 75 min · LO6</p><h2>Mini Capstone: AI-Assisted Adjustable Sensor Mount</h2><p class='hook'>Bring it all together: one mount, one story, seven minutes.</p><p class='files'><a href='../labs/Lab-13-mini-capstone-ai-assisted-adjustable-sensor-mount/LAB-13-Instructions.pdf'>Instructions PDF</a> · <a href='../labs/Lab-13-mini-capstone-ai-assisted-adjustable-sensor-mount/data/'>Data</a> · <a href='../labs/Lab-13-mini-capstone-ai-assisted-adjustable-sensor-mount/scripts/'>Scripts</a></p><p class='sb'><b>Step 10.</b> Deliver a 7-minute business design review: recommendation, value, evidence, trade-offs, risk, next test, and approval request.</p><div class='prompt'><header><div><b>Find the holes before the client does</b><span class='ptool'>Paste into Claude Code, started in this lab folder</span></div><button class='copy' type='button' aria-label='Copy: Find the holes before the client does, Lab 13'>Copy</button></header><pre>Read all files in my capstone folder.
+Build evidence-index.csv:
+requirement | file | result | checked by | status
+Status is Proved, Assumed or Missing.
+Rules:
+- Proved needs a file I can open.
+- A render or AI text is never proof.
+- Flag files with different revisions.
+Then act as a sceptical client.
+Ask me the five hardest questions, one at a time.
+Wait for my answer before the next one.</pre><p class='exp'>✓ An index with honest gaps, then five hard questions. Fix at least one gap before you present.</p></div><p class='check'><b>Done when:</b> The assessor can trace A1–A11 from the final presentation to current Fusion evidence and controlled documentation.</p><p><a href='#top'>Back to the top</a></p></section>
+<p class="foot">Harbour Vision Systems, its people and every figure are fictional and were written for this course.<br>Part of the course Generative AI for 3D Design (TGS-2023039342) · © 2026 Tertiary Infotech Academy Pte Ltd · UEN: 201200696W · www.tertiarycourses.com.sg</p></main><div id="status" role="status" aria-live="polite"></div>
+<script>
+function flash(m){var s=document.getElementById('status');s.textContent=m;s.classList.add('on');setTimeout(function(){s.classList.remove('on')},1400)}
+function fb(t){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}a.remove();return ok}
+document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(){var t=b.closest('.prompt').querySelector('pre').textContent;
+var done=function(){b.textContent='Copied';b.classList.add('done');flash('Copied. Now paste it.');setTimeout(function(){b.textContent='Copy';b.classList.remove('done')},1500)};
+var bad=function(){flash('Copy blocked: select the text and copy it by hand')};
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done,function(){fb(t)?done():bad()})}else{fb(t)?done():bad()}})});
+</script></body></html>

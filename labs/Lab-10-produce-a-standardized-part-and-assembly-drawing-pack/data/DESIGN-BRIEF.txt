@@ -1,0 +1,28 @@
+DESIGN BRIEF  ·  Lab 10: Produce a Standardized Part and Assembly Drawing Pack
+Client: Harbour Vision Systems (fictional)
+
+THE CLIENT'S EMAIL
+"Purchasing will order from your drawings. They do not have Fusion."
+
+WHAT WE KNOW
+- The pack covers the assembly, base, arm, cradle and plate.
+- The assembly has nine parts.
+- The class rules are in drawing-standard.txt.
+
+LIMITS
+- Every sheet carries the same revision letter.
+- The parts list matches the model exactly.
+
+WHAT WE DO NOT KNOW (do not guess: ask, or write UNKNOWN)
+- The suppliers of the bought parts.
+
+NOT PART OF THIS JOB
+- Prices.
+
+YOU HAND IN
+- Assembly sheet with exploded view, balloons and parts list
+- Part sheets for base, arm, cradle and plate
+- One change taken from revision A to B
+- A signed release checklist
+
+Harbour Vision Systems, its people and every figure are fictional and were written for this course.
